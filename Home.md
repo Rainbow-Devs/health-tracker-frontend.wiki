@@ -1,5 +1,5 @@
 # WellPath Wiki
 
 ## Dev Environment Setup
-- macOS
+- [macOS](https://github.com/Rainbow-Devs/health-tracker-frontend/wiki/Setting-up-a-Development-Environment-(macOS))
 - Windows
